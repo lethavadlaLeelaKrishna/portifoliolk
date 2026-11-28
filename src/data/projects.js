@@ -8,6 +8,31 @@
  * category: used by the filter bar.
  */
 export const projects = [
+  // KUSBLAKS entry. Paste inside your projects array.
+// Drafted from your resume and GitHub README only. Please review every line.
+{
+  id: 'kusblaks',
+  title: 'KUSBLAKS — Training Institute Platform',
+  category: 'Web Development',
+  year: '2026',
+  overview:
+    'A modern, responsive training institute platform with a space and universe-inspired design for courses, training programs and institute information.',
+  problem:
+    'Learners need one clear place to discover courses, understand what each program covers and book a demo, in an interface that feels engaging rather than generic.',
+  solution:
+    'A ReactJS and Tailwind CSS web app with responsive pages for courses, training programs and institute details, focused on easy navigation and a distinctive visual theme.',
+  role: 'Developer and trainer — UI design, frontend development and deployment.',
+  contributions: [
+    'Designed a space and universe-inspired UI with a focus on user-friendly navigation',
+    'Built responsive pages for courses, training programs and institute information',
+    'Deployed the site on Vercel',
+  ],
+  tech: ['ReactJS', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Vercel'],
+  image: '',
+  github: '',
+  live: 'https://kusblaks-learn-grow.vercel.app/',
+  accent: 'violet',
+},
   {
     id: 'negotiator',
     title: 'Price Negotiating Chatbot — Text & Voice',
